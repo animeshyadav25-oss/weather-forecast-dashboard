@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background"></div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2><i class="fa-solid fa-cloud-sun"></i> WeatherApp</h2>
+
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Search City">
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <button id="locationBtn">
+                <i class="fa-solid fa-location-dot"></i>
+                Current Location
+            </button>
+
+            <div class="theme-switch">
+                <label>
+                    <input type="checkbox" id="themeToggle">
+                    Dark Mode
+                </label>
+            </div>
+
+            <div class="favorites">
+                <h3>Favourite Cities</h3>
+
+                <ul id="favoriteList">
+
+                </ul>
+            </div>
+
+        </aside>
+
+        <!-- Dashboard -->
+
+        <main class="dashboard">
+
+            <!-- Header -->
+
+            <header>
+
+                <div>
+
+                    <h1 id="cityName">
+                        Lucknow
+                    </h1>
+
+                    <p id="dateTime">
+                        Monday, 10:30 AM
+                    </p>
+
+                </div>
+
+                <div class="weather-icon">
+
+                    <img id="weatherIcon"
+                        src="https://openweathermap.org/img/wn/01d@2x.png">
+
+                </div>
+
+            </header>
+
+            <!-- Current Weather -->
+
+            <section class="current-weather">
+
+                <div class="card">
+
+                    <h2 id="temperature">28°C</h2>
+
+                    <p id="weatherDescription">
+                        Clear Sky
+                    </p>
+
+                </div>
+
+                <div class="weather-details">
+
+                    <div class="detail-card">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                        <h4>Humidity</h4>
+
+                        <p id="humidity">
+                            70%
+                        </p>
+
+                    </div>
+
+                    <div class="detail-card">
+
+                        <i class="fa-solid fa-wind"></i>
+
+                        <h4>Wind</h4>
+
+                        <p id="wind">
+                            10 km/h
+                        </p>
+
+                    </div>
+
+                    <div class="detail-card">
+
+                        <i class="fa-solid fa-gauge-high"></i>
+
+                        <h4>Pressure</h4>
+
+                        <p id="pressure">
+                            1008 hPa
+                        </p>
+
+                    </div>
+
+                    <div class="detail-card">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        <h4>Visibility</h4>
+
+                        <p id="visibility">
+                            10 km
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Forecast -->
+
+            <section class="forecast">
+
+                <h2>
+                    5-Day Forecast
+                </h2>
+
+                <div class="forecast-container" id="forecastContainer">
+
+                </div>
+
+            </section>
+
+            <!-- Highlights -->
+
+            <section class="highlights">
+
+                <div class="highlight-card">
+
+                    <h3>Sunrise</h3>
+
+                    <h2 id="sunrise">
+                        06:01 AM
+                    </h2>
+
+                </div>
+
+                <div class="highlight-card">
+
+                    <h3>Sunset</h3>
+
+                    <h2 id="sunset">
+                        06:58 PM
+                    </h2>
+
+                </div>
+
+                <div class="highlight-card">
+
+                    <h3>Feels Like</h3>
+
+                    <h2 id="feelsLike">
+                        30°C
+                    </h2>
+
+                </div>
+
+                <div class="highlight-card">
+
+                    <h3>UV Index</h3>
+
+                    <h2 id="uvIndex">
+                        5
+                    </h2>
+
+                </div>
+
+            </section>
+
+            <!-- Hourly Forecast -->
+
+            <section class="hourly">
+
+                <h2>Hourly Forecast</h2>
+
+                <div class="hourly-container" id="hourlyContainer">
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- Loading -->
+
+    <div class="loader" id="loader">
+
+        <div class="spinner"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
